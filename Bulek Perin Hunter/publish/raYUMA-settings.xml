@@ -1,0 +1,246 @@
+<?xml version="1.0"?>
+<AppSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <RepeatCount>0</RepeatCount>
+  <FarmAutomationEnabled>true</FarmAutomationEnabled>
+  <Siege>
+    <Enabled>true</Enabled>
+    <AttackHotkey>F9</AttackHotkey>
+    <HpHotkey>F10</HpHotkey>
+    <KeyDelayMs>120</KeyDelayMs>
+    <HpSet>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>1</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>2</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>3</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>4</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>5</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>6</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>7</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>8</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>9</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>1</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>2</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>3</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>4</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>5</Slot>
+      </EquipmentItem>
+    </HpSet>
+    <AttackSet>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>1</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>2</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>3</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>4</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>5</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>6</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>7</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>8</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>9</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>1</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>2</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>3</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>4</Slot>
+      </EquipmentItem>
+      <EquipmentItem>
+        <Enabled>false</Enabled>
+        <ItemName />
+        <ActionbarKey>F1</ActionbarKey>
+        <Slot>5</Slot>
+      </EquipmentItem>
+    </AttackSet>
+  </Siege>
+  <Steps>
+    <DragStep>
+      <StartX>360</StartX>
+      <StartY>280</StartY>
+      <EndX>1617</EndX>
+      <EndY>800</EndY>
+      <DurationMs>500</DurationMs>
+      <DelayAfterMs>1000</DelayAfterMs>
+    </DragStep>
+    <DragStep>
+      <StartX>1543</StartX>
+      <StartY>450</StartY>
+      <EndX>444</EndX>
+      <EndY>450</EndY>
+      <DurationMs>500</DurationMs>
+      <DelayAfterMs>1000</DelayAfterMs>
+    </DragStep>
+    <DragStep>
+      <StartX>360</StartX>
+      <StartY>280</StartY>
+      <EndX>1617</EndX>
+      <EndY>800</EndY>
+      <DurationMs>500</DurationMs>
+      <DelayAfterMs>1000</DelayAfterMs>
+    </DragStep>
+    <DragStep>
+      <StartX>500</StartX>
+      <StartY>450</StartY>
+      <EndX>650</EndX>
+      <EndY>450</EndY>
+      <DurationMs>500</DurationMs>
+      <DelayAfterMs>1000</DelayAfterMs>
+    </DragStep>
+  </Steps>
+  <FarmDurationSeconds>20</FarmDurationSeconds>
+  <BreakDurationSeconds>10</BreakDurationSeconds>
+  <FlarisLoadingSeconds>3</FlarisLoadingSeconds>
+  <ChannelSelectSeconds>3</ChannelSelectSeconds>
+  <FarmSiteLoadingSeconds>3</FarmSiteLoadingSeconds>
+  <HoldWSeconds>7</HoldWSeconds>
+  <HoldDSeconds>0.2</HoldDSeconds>
+  <AutoPerinEnabled>true</AutoPerinEnabled>
+  <AutoPerinIntervalSeconds>20</AutoPerinIntervalSeconds>
+  <PerinPoint>
+    <X>1706</X>
+    <Y>692</Y>
+  </PerinPoint>
+  <FlarisPoint>
+    <X>787</X>
+    <Y>1012</Y>
+  </FlarisPoint>
+  <FarmSitePoint>
+    <X>835</X>
+    <Y>1012</Y>
+  </FarmSitePoint>
+  <ChannelPoint>
+    <X>924</X>
+    <Y>502</Y>
+  </ChannelPoint>
+  <BuffPoint>
+    <X>437</X>
+    <Y>60</Y>
+  </BuffPoint>
+</AppSettings>
